@@ -8,7 +8,7 @@ This tracker is duplicate-safe. Rerunning during the same signal week updates re
 | --- | --- |
 | Start signal date | 2026-05-01 |
 | Latest signal date | 2026-11-27 |
-| Last data date | 2026-11-30 |
+| Last data date | 2026-12-01 |
 | Tracker action | updated_existing_signal_no_duplicate |
 | Tracked weeks | 31 |
 | Closed weeks | 30 |
@@ -16,14 +16,14 @@ This tracker is duplicate-safe. Rerunning during the same signal week updates re
 | Signal rows in ledger | 31 |
 | Capital injected (SGD) | 200.00 |
 | Net capital contributed (SGD) | 10,200.00 |
-| Model equity (SGD) | 9,243.64 |
-| SPY equity (SGD) | 10,420.62 |
-| Model total return | -9.3% |
-| SPY total return | 2.2% |
-| Excess return | -11.5% |
-| Model Sharpe | -1.102 |
-| SPY Sharpe | 0.067 |
-| Model MaxDD | -16.4% |
+| Model equity (SGD) | 9,076.92 |
+| SPY equity (SGD) | 10,507.77 |
+| Model total return | -11.0% |
+| SPY total return | 3.1% |
+| Excess return | -14.0% |
+| Model Sharpe | -1.266 |
+| SPY Sharpe | 0.153 |
+| Model MaxDD | -17.9% |
 | SPY MaxDD | -11.5% |
 | Latest target allocation | SPXS 33.3%,  TLT 33.3%,  GLD 13.3%,  SHY 20.0% |
 
@@ -51,7 +51,7 @@ This tracker is duplicate-safe. Rerunning during the same signal week updates re
 | 2026-11-06 | 2026-11-09 | CLOSED | NERVOUS_MARKET | +3.3% | +2.6% | +0.7% |
 | 2026-11-13 | 2026-11-16 | CLOSED | NORMAL | -8.6% | -8.6% | +0.0% |
 | 2026-11-20 | 2026-11-23 | CLOSED | CRASH_SHORT | -5.0% | +5.6% | -10.6% |
-| 2026-11-27 | 2026-11-30 | OPEN | CRASH_SHORT | -0.4% | +0.6% | -1.0% |
+| 2026-11-27 | 2026-11-30 | OPEN | CRASH_SHORT | -2.2% | +1.5% | -3.6% |
 
 ## Files written
 
