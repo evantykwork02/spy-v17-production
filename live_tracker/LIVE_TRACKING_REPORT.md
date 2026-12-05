@@ -7,22 +7,22 @@ This tracker is duplicate-safe. Rerunning during the same signal week updates re
 | Field | Value |
 | --- | --- |
 | Start signal date | 2026-05-01 |
-| Latest signal date | 2026-11-27 |
-| Last data date | 2026-12-01 |
-| Tracker action | updated_existing_signal_no_duplicate |
+| Latest signal date | 2026-12-04 |
+| Last data date | 2026-12-04 |
+| Tracker action | appended_new_signal |
 | Tracked weeks | 31 |
 | Closed weeks | 30 |
-| Pending next-week signals | 0 |
-| Signal rows in ledger | 31 |
+| Pending next-week signals | 1 |
+| Signal rows in ledger | 32 |
 | Capital injected (SGD) | 200.00 |
 | Net capital contributed (SGD) | 10,200.00 |
-| Model equity (SGD) | 9,076.92 |
-| SPY equity (SGD) | 10,507.77 |
-| Model total return | -11.0% |
-| SPY total return | 3.1% |
-| Excess return | -14.0% |
-| Model Sharpe | -1.266 |
-| SPY Sharpe | 0.153 |
+| Model equity (SGD) | 9,304.50 |
+| SPY equity (SGD) | 10,351.80 |
+| Model total return | -8.7% |
+| SPY total return | 1.5% |
+| Excess return | -10.3% |
+| Model Sharpe | -1.006 |
+| SPY Sharpe | -0.008 |
 | Model MaxDD | -17.9% |
 | SPY MaxDD | -11.5% |
 | Latest target allocation | SPXS 33.3%,  TLT 33.3%,  GLD 13.3%,  SHY 20.0% |
@@ -31,7 +31,6 @@ This tracker is duplicate-safe. Rerunning during the same signal week updates re
 
 | Signal date | Trade date | Status | Regime | Signal | Allocation |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-09 | 2026-10-12 | ACTIVE | DUAL_BOOST | 1.40 | SPY 80.0%,  SPXL 20.0% |
 | 2026-10-16 | 2026-10-19 | ACTIVE | NORMAL | 1.00 | SPY 100.0% |
 | 2026-10-23 | 2026-10-26 | ACTIVE | NORMAL | 1.00 | SPY 100.0% |
 | 2026-10-30 | 2026-11-02 | ACTIVE | NORMAL | 1.00 | SPY 100.0% |
@@ -39,6 +38,7 @@ This tracker is duplicate-safe. Rerunning during the same signal week updates re
 | 2026-11-13 | 2026-11-16 | ACTIVE | NORMAL | 1.00 | SPY 100.0% |
 | 2026-11-20 | 2026-11-23 | ACTIVE | CRASH_SHORT | -1.00 | SPXS 33.3%,  TLT 33.3%,  GLD 13.3%,  SHY 20.0% |
 | 2026-11-27 | 2026-11-30 | ACTIVE | CRASH_SHORT | -1.00 | SPXS 33.3%,  TLT 33.3%,  GLD 13.3%,  SHY 20.0% |
+| 2026-12-04 | pending | PENDING_EXECUTION | CRASH_SHORT | -1.00 | SPXS 33.3%,  TLT 33.3%,  GLD 13.3%,  SHY 20.0% |
 
 ## Recent signal-period results
 
@@ -51,7 +51,13 @@ This tracker is duplicate-safe. Rerunning during the same signal week updates re
 | 2026-11-06 | 2026-11-09 | CLOSED | NERVOUS_MARKET | +3.3% | +2.6% | +0.7% |
 | 2026-11-13 | 2026-11-16 | CLOSED | NORMAL | -8.6% | -8.6% | +0.0% |
 | 2026-11-20 | 2026-11-23 | CLOSED | CRASH_SHORT | -5.0% | +5.6% | -10.6% |
-| 2026-11-27 | 2026-11-30 | OPEN | CRASH_SHORT | -2.2% | +1.5% | -3.6% |
+| 2026-11-27 | 2026-11-30 | OPEN | CRASH_SHORT | +0.3% | -0.0% | +0.3% |
+
+## Pending next signal
+
+| Signal | Trade | Regime | Signal | Allocation |
+| --- | --- | --- | --- | --- |
+| 2026-12-04 | pending | CRASH_SHORT | -1.0 | SPXS 33.3%,  TLT 33.3%,  GLD 13.3%,  SHY 20.0% |
 
 ## Files written
 
