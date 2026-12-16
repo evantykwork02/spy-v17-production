@@ -16,8 +16,8 @@
   "model_total_return": -0.0415136598266036,
   "spy_total_return": -0.027318304017036166,
   "excess_return": -0.014195355809567434,
-  "model_sharpe": -0.5230926958184766,
-  "spy_sharpe": -0.43337714816046485,
+  "model_sharpe": -0.52309990235072,
+  "spy_sharpe": -0.43338491373878407,
   "model_max_drawdown": -0.17735619544766557,
   "spy_max_drawdown": -0.11459526655375551,
   "latest_target_allocation": "SPXS 33.3%,  TLT 33.3%,  GLD 13.3%,  SHY 20.0%"
