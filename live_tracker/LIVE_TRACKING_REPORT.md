@@ -8,7 +8,7 @@ This tracker is duplicate-safe. Rerunning during the same signal week updates re
 | --- | --- |
 | Start signal date | 2026-05-01 |
 | Latest signal date | 2026-12-18 |
-| Last data date | 2026-12-21 |
+| Last data date | 2026-12-22 |
 | Tracker action | updated_existing_signal_no_duplicate |
 | Tracked weeks | 34 |
 | Closed weeks | 33 |
@@ -16,13 +16,13 @@ This tracker is duplicate-safe. Rerunning during the same signal week updates re
 | Signal rows in ledger | 34 |
 | Capital injected (SGD) | 200.00 |
 | Net capital contributed (SGD) | 10,200.00 |
-| Model equity (SGD) | 9,312.81 |
-| SPY equity (SGD) | 10,434.05 |
-| Model total return | -8.6% |
-| SPY total return | 2.3% |
-| Excess return | -11.0% |
-| Model Sharpe | -0.898 |
-| SPY Sharpe | 0.060 |
+| Model equity (SGD) | 9,258.83 |
+| SPY equity (SGD) | 10,373.57 |
+| Model total return | -9.2% |
+| SPY total return | 1.8% |
+| Excess return | -10.9% |
+| Model Sharpe | -0.946 |
+| SPY Sharpe | 0.005 |
 | Model MaxDD | -17.7% |
 | SPY MaxDD | -11.6% |
 | Latest target allocation | SPY 100.0% |
@@ -51,7 +51,7 @@ This tracker is duplicate-safe. Rerunning during the same signal week updates re
 | 2026-11-27 | 2026-11-30 | CLOSED | CRASH_SHORT | +0.5% | -0.0% | +0.5% |
 | 2026-12-04 | 2026-12-07 | CLOSED | CRASH_SHORT | +3.6% | -3.1% | +6.7% |
 | 2026-12-11 | 2026-12-14 | CLOSED | CRASH_SHORT | -4.1% | +3.5% | -7.6% |
-| 2026-12-18 | 2026-12-21 | OPEN | NORMAL | +0.6% | +0.6% | +0.0% |
+| 2026-12-18 | 2026-12-21 | OPEN | NORMAL | -0.0% | -0.0% | +0.0% |
 
 ## Files written
 
