@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-25",
+  "date": "2027-01-01",
   "currency": "SGD",
-  "v12_signal": 1.0,
-  "v17_signal": 1.0,
-  "regime": "NORMAL",
-  "net_equity_exposure": 1.0,
+  "v12_signal": 0.6,
+  "v17_signal": 0.6,
+  "regime": "DEFENSIVE",
+  "net_equity_exposure": 0.6,
   "calm_bull_trigger": 0,
-  "target_allocation": "SPY 100.0%",
+  "target_allocation": "SPY 60.0%,  TLT 20.0%,  GLD 8.0%,  SHY 12.0%",
   "weights": {
-    "SPY": 1.0,
+    "SPY": 0.6,
     "SPXL": 0.0,
     "SPXS": 0.0,
-    "TLT": 0.0,
-    "GLD": 0.0,
-    "SHY": 0.0
+    "TLT": 0.2,
+    "GLD": 0.08000000000000002,
+    "SHY": 0.12
   },
-  "reason": "No high-conviction trigger; baseline 100% SPY.",
+  "reason": "V12 defensive risk-control signal retained.",
   "data_source": "forced refresh",
   "risk_free_rate_annual_pct": 4.46,
-  "risk_free_rate_date": "2026-12-29",
+  "risk_free_rate_date": "2026-12-31",
   "risk_free_rate_source": "DGS3MO"
 }

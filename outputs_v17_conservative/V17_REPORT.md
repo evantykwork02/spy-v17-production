@@ -1,43 +1,43 @@
 # SPY V17 Conservative — Performance & Validation Report
 
-_Report generated for signal date **2026-12-25**_
+_Report generated for signal date **2027-01-01**_
 _Data source: forced refresh_
 
 ## Executive summary
 
-- This week's regime: **NORMAL** with target net SPY exposure **1.00x**
-- Allocation: SPY 100.0%
+- This week's regime: **DEFENSIVE** with target net SPY exposure **0.60x**
+- Allocation: SPY 60.0%,  TLT 20.0%,  GLD 8.0%,  SHY 12.0%
 
 **Long-run performance (2009 → present)**
 
 | Model | Total return | CAGR | Sharpe | Max drawdown | Calmar |
 | --- | --- | --- | --- | --- | --- |
-| SPY buy-and-hold | 1155.6% | 15.03% | 0.859 | -33.7% | 0.446 |
-| V12 (defensive engine) | 2874.8% | 20.65% | 1.047 | -24.2% | 0.855 |
-| **V17 Conservative** | **4238.2%** | **23.20%** | **1.089** | **-24.2%** | **0.960** |
+| SPY buy-and-hold | 1133.8% | 14.91% | 0.854 | -33.7% | 0.442 |
+| V12 (defensive engine) | 2823.2% | 20.53% | 1.041 | -24.2% | 0.849 |
+| **V17 Conservative** | **4163.1%** | **23.07%** | **1.084** | **-24.2%** | **0.955** |
 
-**V17 outperformed SPY by +3082.7% in total return, with Sharpe +0.230 higher and max drawdown +9.6% (less negative is better).**
+**V17 outperformed SPY by +3029.2% in total return, with Sharpe +0.230 higher and max drawdown +9.6% (less negative is better).**
 
 ## This week's signal
 
 | Field | Value |
 | --- | --- |
-| Date | 2026-12-25 |
-| V12 score | 1.00 |
-| V17 score | 1.00 |
-| Regime | NORMAL |
-| Net equity exposure | 1.00x |
+| Date | 2027-01-01 |
+| V12 score | 0.60 |
+| V17 score | 0.60 |
+| Regime | DEFENSIVE |
+| Net equity exposure | 0.60x |
 | Calm-bull trigger | no |
-| Allocation | SPY 100.0% |
-| Reason | No high-conviction trigger; baseline 100% SPY. |
+| Allocation | SPY 60.0%,  TLT 20.0%,  GLD 8.0%,  SHY 12.0% |
+| Reason | V12 defensive risk-control signal retained. |
 
 ## Out-of-sample period (2021 → present)
 
 | Model | Total return | CAGR | Sharpe | Max drawdown | Calmar |
 | --- | --- | --- | --- | --- | --- |
-| SPY buy-and-hold | 113.3% | 13.53% | 0.835 | -24.5% | 0.552 |
-| V12 | 189.2% | 19.47% | 0.961 | -17.7% | 1.102 |
-| V17 Conservative | 224.1% | 21.78% | 0.986 | -17.9% | 1.219 |
+| SPY buy-and-hold | 109.6% | 13.18% | 0.817 | -24.5% | 0.538 |
+| V12 | 184.2% | 19.10% | 0.941 | -17.7% | 1.081 |
+| V17 Conservative | 218.5% | 21.39% | 0.969 | -17.9% | 1.197 |
 
 ## Behaviour during historical stress events
 
@@ -72,28 +72,28 @@ _Data source: forced refresh_
 | 2023 | +26.2% | +26.6% | +27.2% |
 | 2024 | +24.9% | +27.6% | +30.0% |
 | 2025 | +17.7% | +36.3% | +38.4% |
-| 2026 | +9.2% | -2.5% | -3.5% |
+| 2026 | +7.3% | -4.2% | -5.1% |
 
 ## Statistical significance (paired block bootstrap)
 
 | Comparison | Period | Metric | Observed delta | p_fail | Verdict |
 | --- | --- | --- | --- | --- | --- |
-| vs V12 | full | total_return | +1363.4% | 0.0000 | highly significant (p<0.01) |
-| vs V12 | full | sharpe | +0.037 | 0.0700 | borderline |
-| vs V12 | full | calmar | +0.105 | 0.1000 | not significant |
-| vs V12 | full | max_drawdown | -0.0% | 0.7700 | not significant |
-| vs V12 | holdout_2021_plus | total_return | +34.9% | 0.0500 | borderline |
-| vs V12 | holdout_2021_plus | sharpe | +0.004 | 0.5050 | not significant |
-| vs V12 | holdout_2021_plus | calmar | +0.117 | 0.3200 | not significant |
-| vs V12 | holdout_2021_plus | max_drawdown | -0.2% | 0.8450 | not significant |
-| vs SPY | full | total_return | +3082.7% | 0.0000 | highly significant (p<0.01) |
+| vs V12 | full | total_return | +1339.8% | 0.0000 | highly significant (p<0.01) |
+| vs V12 | full | sharpe | +0.037 | 0.1000 | not significant |
+| vs V12 | full | calmar | +0.105 | 0.1050 | not significant |
+| vs V12 | full | max_drawdown | +0.0% | 0.8400 | not significant |
+| vs V12 | holdout_2021_plus | total_return | +34.3% | 0.0300 | significant (p<0.05) |
+| vs V12 | holdout_2021_plus | sharpe | +0.006 | 0.4500 | not significant |
+| vs V12 | holdout_2021_plus | calmar | +0.117 | 0.3450 | not significant |
+| vs V12 | holdout_2021_plus | max_drawdown | -0.2% | 0.8600 | not significant |
+| vs SPY | full | total_return | +3029.2% | 0.0000 | highly significant (p<0.01) |
 | vs SPY | full | sharpe | +0.306 | 0.0000 | highly significant (p<0.01) |
-| vs SPY | full | calmar | +0.514 | 0.0150 | significant (p<0.05) |
-| vs SPY | full | max_drawdown | +9.6% | 0.2500 | not significant |
-| vs SPY | holdout_2021_plus | total_return | +110.8% | 0.0350 | significant (p<0.05) |
-| vs SPY | holdout_2021_plus | sharpe | +0.341 | 0.0950 | borderline |
-| vs SPY | holdout_2021_plus | calmar | +0.667 | 0.1650 | not significant |
-| vs SPY | holdout_2021_plus | max_drawdown | +6.6% | 0.5200 | not significant |
+| vs SPY | full | calmar | +0.512 | 0.0150 | significant (p<0.05) |
+| vs SPY | full | max_drawdown | +9.6% | 0.2150 | not significant |
+| vs SPY | holdout_2021_plus | total_return | +108.9% | 0.0200 | significant (p<0.05) |
+| vs SPY | holdout_2021_plus | sharpe | +0.342 | 0.0900 | borderline |
+| vs SPY | holdout_2021_plus | calmar | +0.659 | 0.1850 | not significant |
+| vs SPY | holdout_2021_plus | max_drawdown | +6.6% | 0.5450 | not significant |
 
 ## Honest interpretation
 
